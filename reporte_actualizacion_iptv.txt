@@ -1,9 +1,9 @@
 Fuentes descargadas: 24/24
-Canales anteriores conservados: 1861
-Candidatos revisados: 1015
-Candidatos HLS: 10
-Canales nuevos: 10
-Total en M3U: 1871
+Canales anteriores conservados: 1868
+Candidatos revisados: 1011
+Candidatos HLS: 6
+Canales nuevos: 6
+Total en M3U: 1874
 Yota TV: playlist configurada;
 integracion web pendiente
 Aviso: HLS comprobado no garantiza imagen en Chrome ni permisos de redistribucion.
